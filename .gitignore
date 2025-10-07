@@ -1,0 +1,27 @@
+# Node modules (for both frontend and backend)
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment files
+.env
+frontend/.env
+backend/.env
+
+# Log files
+*.log
+
+# OS-related
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+frontend/dist/
+frontend/build/
+backend/dist/
+backend/build/
+
+# Optional: VSCode settings
+.vscode/
